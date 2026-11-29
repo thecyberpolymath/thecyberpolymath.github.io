@@ -41,6 +41,7 @@ body {
   font-size: 0.78rem;
   letter-spacing: 0.14em;
   text-transform: uppercase;
+  transition: color 0.2s ease;
 }
 
 .nav-links a:hover,
@@ -70,8 +71,7 @@ body {
 .thumb-wrap {
   width: 100%;
   aspect-ratio: 1 / 1;
-  background-color: #16161a;
-  border: 1px solid #222228;
+  background-color: #0b0b0d;
   overflow: hidden;
   margin-bottom: 1rem;
 }
@@ -81,14 +81,22 @@ body {
   height: 100%;
   object-fit: cover;
   display: block;
+  opacity: 1;
+  transition: opacity 0.25s ease;
 }
 
 .project-card h3 {
-  color: #a8a8a8;
+  color: #8e8e93;
   font-size: 0.82rem;
   font-weight: 400;
   letter-spacing: 0.14em;
   text-transform: uppercase;
+  transition: color 0.25s ease;
+}
+
+/* Hover interactivity matching Anhad's site */
+.project-card:hover .thumb-wrap img {
+  opacity: 0.72;
 }
 
 .project-card:hover h3 {
@@ -110,6 +118,7 @@ body {
   letter-spacing: 0.12em;
   text-transform: uppercase;
   margin-bottom: 2rem;
+  transition: color 0.2s ease;
 }
 
 .back-link:hover {
@@ -224,6 +233,7 @@ code {
   font-family: inherit;
   font-size: 0.95rem;
   outline: none;
+  transition: border-color 0.2s ease;
 }
 
 .form-group input:focus,
@@ -240,6 +250,7 @@ code {
   font-size: 0.9rem;
   font-weight: 500;
   cursor: pointer;
+  transition: background-color 0.2s ease;
 }
 
 .submit-btn:hover {
@@ -263,4 +274,3 @@ code {
     grid-template-columns: 1fr;
   }
 }
-
